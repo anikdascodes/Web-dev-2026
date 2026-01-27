@@ -5,7 +5,7 @@ Build a single-page resume website in HTML that looks like the provided layout. 
 
 - Public GitHub repository
 
-<img src="/nodebox/image.png" alt="My logo" width="1000">
+<img src="/media/anik/USB STICK2/cohort-26/Web-dev-2026/27- jan- Assignment/image.png" alt="My logo" width="1000">
 Keep the structure clean and readable. Focus on proper HTML tags (headings, paragraphs, lists, tables, and sections) and match the overall layout as closely as possible.
 
 <h2>Submission Instructions </h2>
